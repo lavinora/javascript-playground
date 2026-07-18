@@ -1,11 +1,27 @@
 # Frontend Playground
 
-Project untuk belajar fundamental frontend.
+Repository untuk belajar fundamental frontend development.
+
+## Goal
+
+Memahami konsep programming sebelum membangun aplikasi kompleks.
 
 ## Learning Path
 
-1. JavaScript Fundamental
-2. TypeScript Fundamental
-3. Problem Solving
-4. React Fundamental
-5. Mini Projects
+- [ ] JavaScript Fundamental
+- [ ] TypeScript Fundamental
+- [ ] Problem Solving
+- [ ] React Fundamental
+- [ ] Mini Projects
+
+## Projects
+
+### Todo List
+Status: Learning
+
+Concepts:
+- Variable
+- Object
+- Array
+- Function
+- State Management
